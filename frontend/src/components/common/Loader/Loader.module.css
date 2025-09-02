@@ -1,0 +1,15 @@
+.loader {
+  @apply border-solid rounded-full border-gray-200 animate-spin;
+}
+
+.small {
+  @apply w-6 h-6 border-2 border-t-blue-600;
+}
+
+.medium {
+  @apply w-8 h-8 border-2 border-t-blue-600;
+}
+
+.large {
+  @apply w-12 h-12 border-4 border-t-blue-600;
+}

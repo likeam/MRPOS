@@ -1,0 +1,23 @@
+We are going to create a Restaurant POS system with the following features:
+1. **Technology Stack**: MERN (MongoDB, Express.js, React, Node.js), ES6, Tailwind CSS, Vite, Redux Toolkit, Axios.
+2. **No user authentication** for now, but we might need to manage state for orders, menu, etc.
+3. **Order Types**: Dine-in, Takeaway, Home Delivery.
+4. **Categories and Menu**: Select categories then menu items. Each menu item can be added to an order.
+5. **Printing**: 
+   - Kitchen prints  for the edited part of the order only (to avoid duplication).
+   - Bill prints
+6. **Dine-in**: 
+   - Table selection.
+   - Kitchen print only for the edited part (new items or modifications).
+   - Bill with an option to add 10% service charge.
+7. **Home Delivery**: 
+   - Form for customer name, phone, address.
+   - Editable delivery charges on Bill
+   - Send bill to customer via WhatsApp.
+8. **Dashboard**:
+   - Daily report (from 10am to 2am, 16 hours).
+   - Weekly report.
+   - Monthly report.
+   - All reports with Each menu sale.
+   - Menu management.
+   - Order management.

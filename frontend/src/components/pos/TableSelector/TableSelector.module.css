@@ -1,0 +1,122 @@
+.tableSelector {
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.search {
+  margin-bottom: 1rem;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tablesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.tableButton {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+  min-height: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.tableButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.available {
+  background-color: #f0f9f0;
+  border-color: #c3e6c3;
+}
+
+.available:hover:not(:disabled) {
+  background-color: #e0f2e0;
+  transform: translateY(-2px);
+}
+
+.occupied {
+  background-color: #fef0f0;
+  border-color: #f5c6cb;
+}
+
+.reserved {
+  background-color: #fffaf0;
+  border-color: #ffeaa7;
+}
+
+.selected {
+  border: 2px solid #4299e1;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.3);
+}
+
+.tableNumber {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.tableInfo {
+  font-size: 0.75rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.capacity {
+  margin-bottom: 0.1rem;
+}
+
+.location {
+  color: #666;
+}
+
+.tableStatus {
+  position: absolute;
+  top: 0.25rem;
+  right: 0.25rem;
+  font-size: 0.7rem;
+  padding: 0.1rem 0.4rem;
+  border-radius: 10px;
+  color: white;
+}
+
+.available .tableStatus {
+  background-color: #38a169;
+}
+
+.occupied .tableStatus {
+  background-color: #e53e3e;
+}
+
+.reserved .tableStatus {
+  background-color: #d69e2e;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}

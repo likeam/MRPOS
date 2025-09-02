@@ -1,0 +1,35 @@
+.header {
+  @apply bg-gray-800 text-white p-4 flex items-center justify-between shadow-md;
+}
+
+.logo h1 {
+  @apply text-xl font-bold;
+}
+
+.info {
+  @apply flex items-center space-x-4;
+}
+
+.time {
+  @apply text-sm;
+}
+
+.orderInfo {
+  @apply flex items-center space-x-2 bg-gray-700 px-3 py-1 rounded-md;
+}
+
+.orderType {
+  @apply capitalize font-medium;
+}
+
+.tableNumber {
+  @apply bg-blue-600 px-2 py-1 rounded text-xs;
+}
+
+.actions {
+  @apply flex items-center space-x-2;
+}
+
+.actionButton {
+  @apply p-2 rounded-full hover:bg-gray-700 transition-colors;
+}

@@ -1,0 +1,179 @@
+.sidebar {
+  background-color: #1f2937;
+  color: white;
+  width: 280px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 40;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.logo {
+  padding: 1.5rem 1rem;
+  border-bottom: 1px solid #374151;
+  text-align: center;
+}
+
+.logo h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+.nav {
+  flex: 1;
+  padding: 1rem 0;
+  overflow-y: auto;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menuItem {
+  margin: 0.25rem 0.5rem;
+}
+
+.menuButton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  color: #d1d5db;
+  background: none;
+  border: none;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.menuButton:hover {
+  background-color: #374151;
+  color: #ffffff;
+}
+
+.menuButton.active {
+  background-color: #3b82f6;
+  color: #ffffff;
+}
+
+.menuButton span:first-child {
+  margin-right: 0.75rem;
+  font-size: 1.25rem;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menuLabel {
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+}
+
+.footer {
+  padding: 1rem;
+  border-top: 1px solid #374151;
+}
+
+.restaurantInfo {
+  text-align: center;
+}
+
+.restaurantInfo h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+.restaurantInfo p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 1024px) {
+  .sidebar {
+    width: 220px;
+  }
+
+  .menuLabel {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 70px;
+    overflow: hidden;
+  }
+
+  .logo h2 {
+    font-size: 1rem;
+  }
+
+  .menuLabel {
+    display: none;
+  }
+
+  .menuButton {
+    justify-content: center;
+    padding: 0.75rem;
+  }
+
+  .menuButton span:first-child {
+    margin-right: 0;
+  }
+
+  .footer {
+    display: none;
+  }
+}
+
+/* Animation for menu items */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.menuItem {
+  animation: fadeIn 0.3s ease forwards;
+}
+
+.menuItem:nth-child(1) {
+  animation-delay: 0.05s;
+}
+.menuItem:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.menuItem:nth-child(3) {
+  animation-delay: 0.15s;
+}
+.menuItem:nth-child(4) {
+  animation-delay: 0.2s;
+}
+.menuItem:nth-child(5) {
+  animation-delay: 0.25s;
+}

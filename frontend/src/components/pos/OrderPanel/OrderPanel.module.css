@@ -1,0 +1,39 @@
+.orderPanel {
+  @apply flex h-full bg-white rounded-lg shadow;
+}
+
+.sidebar {
+  @apply w-1/4 border-r border-gray-200 p-4 overflow-y-auto;
+}
+
+.mainContent {
+  @apply w-2/4 p-4 overflow-y-auto;
+}
+
+.orderSummary {
+  @apply w-1/4 border-l border-gray-200 p-4 overflow-y-auto;
+}
+
+.sectionTitle {
+  @apply text-lg font-semibold mb-3 text-gray-700;
+}
+
+.orderTypeSelector {
+  @apply mb-6;
+}
+
+.orderTypeButtons {
+  @apply grid grid-cols-1 gap-2;
+}
+
+.orderTypeButton {
+  @apply px-4 py-2 rounded border border-gray-300 text-gray-700 text-sm font-medium transition-colors;
+}
+
+.orderTypeButton:hover {
+  @apply bg-gray-100;
+}
+
+.orderTypeButton.active {
+  @apply bg-blue-600 text-white border-blue-600;
+}
